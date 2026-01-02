@@ -1,0 +1,30 @@
+# ==========================================
+# Core Dependencies
+# ==========================================
+
+# Framework
+Django>=4.2,<5.0
+
+# YouTube & Audio Processing
+pytubefix>=6.20.0
+
+# AI Services
+assemblyai>=0.38.0
+groq>=0.13.0
+
+# Environment Configuration
+python-dotenv>=1.0.1
+
+# ==========================================
+# Development Tools (Optional)
+# Uncomment only if you plan to use them
+# ==========================================
+
+# Code Formatting
+# black>=24.0.0
+
+# Linting
+# flake8>=7.0.0
+
+# Type Checking
+# mypy>=1.10.0
